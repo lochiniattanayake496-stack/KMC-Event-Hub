@@ -1,0 +1,841 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Source\\KMC.EventService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\views\\home\\addevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\views\\home\\addevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\services\\organizerwebservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\services\\organizerwebservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\models\\eventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\models\\eventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\home\\editevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\home\\editevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\home\\addevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\home\\addevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\services\\ieventwebservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\services\\ieventwebservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\services\\eventwebservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\services\\eventwebservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\models\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\models\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\models\\eventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\models\\eventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\repositories\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\repositories\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\repositories\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\repositories\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\profiles\\eventprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\profiles\\eventprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\model\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\model\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\model\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\model\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\dto\\eventreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\dto\\eventreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\dto\\eventcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\dto\\eventcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|c:\\source\\kmc.eventservice\\kmc.eventweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B81E39E4-4975-4845-99B3-7B46311262C2}|KMC.EventWeb\\KMC.EventWeb.csproj|solutionrelative:kmc.eventweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\migrations\\20260330154100_initialcreatetosql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\migrations\\20260330154100_initialcreatetosql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\migrations\\20260406154637_addeventlink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\migrations\\20260406154637_addeventlink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\migrations\\20260406145614_updateeventmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\migrations\\20260406145614_updateeventmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|c:\\source\\kmc.eventservice\\organizerportal\\data\\migrations\\20260408095515_initialidentitysetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00ED312-8B00-4583-B760-2C9612D66755}|OrganizerPortal\\OrganizerPortal.csproj|solutionrelative:organizerportal\\data\\migrations\\20260408095515_initialidentitysetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|c:\\source\\kmc.eventservice\\kmc.eventservice\\migrations\\20260408073635_addispublicproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C709779-656D-E5EC-AC67-B254A24E47E1}|KMC.EventService\\KMC.EventService.csproj|solutionrelative:kmc.eventservice\\migrations\\20260408073635_addispublicproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrganizerWebService.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Services\\OrganizerWebService.cs",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Services\\OrganizerWebService.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Services\\OrganizerWebService.cs",
+              "RelativeToolTip": "OrganizerPortal\\Services\\OrganizerWebService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T10:11:48.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddEvent.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\AddEvent.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Views\\Home\\AddEvent.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\AddEvent.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Views\\Home\\AddEvent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T10:20:34.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T22:47:42.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAEQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T10:17:49.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Program.cs",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Program.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Program.cs",
+              "RelativeToolTip": "OrganizerPortal\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwC0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:51:36.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T23:45:34.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventViewModel.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Models\\EventViewModel.cs",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Models\\EventViewModel.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Models\\EventViewModel.cs",
+              "RelativeToolTip": "OrganizerPortal\\Models\\EventViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T10:12:31.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OrganizerPortal\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T10:16:19.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Program.cs",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Program.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Program.cs",
+              "RelativeToolTip": "KMC.EventWeb\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:05:14.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\Home\\Register.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T11:37:20.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T06:37:57.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T06:36:25.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EditEvent.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\EditEvent.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\Home\\EditEvent.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\EditEvent.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\Home\\EditEvent.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-02T11:14:26.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddEvent.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\AddEvent.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\Home\\AddEvent.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Home\\AddEvent.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\Home\\AddEvent.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T06:38:59.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEventWebService.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Services\\IEventWebService.cs",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Services\\IEventWebService.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Services\\IEventWebService.cs",
+              "RelativeToolTip": "KMC.EventWeb\\Services\\IEventWebService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:22:27.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventWebService.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Services\\EventWebService.cs",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Services\\EventWebService.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Services\\EventWebService.cs",
+              "RelativeToolTip": "KMC.EventWeb\\Services\\EventWebService.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAmwFUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T06:21:19.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegistrationViewModel.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Models\\RegistrationViewModel.cs",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Models\\RegistrationViewModel.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Models\\RegistrationViewModel.cs",
+              "RelativeToolTip": "KMC.EventWeb\\Models\\RegistrationViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:42:47.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventViewModel.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Models\\EventViewModel.cs",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Models\\EventViewModel.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Models\\EventViewModel.cs",
+              "RelativeToolTip": "KMC.EventWeb\\Models\\EventViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:27:41.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "KMC.EventWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAIwHUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T06:39:17.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Program.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Program.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Program.cs",
+              "RelativeToolTip": "KMC.EventService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:16:56.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Services\\IEventService.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Services\\IEventService.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Services\\IEventService.cs",
+              "RelativeToolTip": "KMC.EventService\\Services\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T08:48:08.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Services\\EventService.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Services\\EventService.cs",
+              "RelativeToolTip": "KMC.EventService\\Services\\EventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T08:48:28.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IEventRepository.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Repositories\\IEventRepository.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Repositories\\IEventRepository.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Repositories\\IEventRepository.cs",
+              "RelativeToolTip": "KMC.EventService\\Repositories\\IEventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T08:41:32.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EventRepository.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Repositories\\EventRepository.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Repositories\\EventRepository.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Repositories\\EventRepository.cs",
+              "RelativeToolTip": "KMC.EventService\\Repositories\\EventRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvzAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T08:42:46.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EventProfile.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Profiles\\EventProfile.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Profiles\\EventProfile.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Profiles\\EventProfile.cs",
+              "RelativeToolTip": "KMC.EventService\\Profiles\\EventProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T06:45:29.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Model\\Registration.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Model\\Registration.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Model\\Registration.cs",
+              "RelativeToolTip": "KMC.EventService\\Model\\Registration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T15:43:47.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Model\\Event.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Model\\Event.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Model\\Event.cs",
+              "RelativeToolTip": "KMC.EventService\\Model\\Event.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:00:58.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EventReadDto.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\DTO\\EventReadDto.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\DTO\\EventReadDto.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\DTO\\EventReadDto.cs",
+              "RelativeToolTip": "KMC.EventService\\DTO\\EventReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T13:48:07.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EventCreateDto.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\DTO\\EventCreateDto.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\DTO\\EventCreateDto.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\DTO\\EventCreateDto.cs",
+              "RelativeToolTip": "KMC.EventService\\DTO\\EventCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T06:43:56.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegistrationsController.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Controllers\\RegistrationsController.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Controllers\\RegistrationsController.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Controllers\\RegistrationsController.cs",
+              "RelativeToolTip": "KMC.EventService\\Controllers\\RegistrationsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T15:14:34.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "KMC.EventService\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T08:54:36.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\appsettings.json",
+              "RelativeDocumentMoniker": "KMC.EventService\\appsettings.json",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\appsettings.json",
+              "RelativeToolTip": "KMC.EventService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T15:05:56.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\appsettings.json",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\appsettings.json",
+              "RelativeToolTip": "KMC.EventWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-30T15:26:08.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwD4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T10:18:41.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "OrganizerPortal\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "OrganizerPortal\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-08T23:13:36.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "KMC.EventService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "KMC.EventService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-21T09:02:10.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T10:46:14.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T10:51:37.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "OrganizerPortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T10:52:05.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20260408095515_InitialIdentitySetup.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Data\\Migrations\\20260408095515_InitialIdentitySetup.cs",
+              "RelativeDocumentMoniker": "OrganizerPortal\\Data\\Migrations\\20260408095515_InitialIdentitySetup.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\Data\\Migrations\\20260408095515_InitialIdentitySetup.cs",
+              "RelativeToolTip": "OrganizerPortal\\Data\\Migrations\\20260408095515_InitialIdentitySetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:55:15.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\OrganizerPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "OrganizerPortal\\appsettings.json",
+              "ToolTip": "C:\\Source\\KMC.EventService\\OrganizerPortal\\appsettings.json",
+              "RelativeToolTip": "OrganizerPortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-08T09:50:23.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20260408073635_AddIsPublicProperty.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260408073635_AddIsPublicProperty.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Migrations\\20260408073635_AddIsPublicProperty.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260408073635_AddIsPublicProperty.cs",
+              "RelativeToolTip": "KMC.EventService\\Migrations\\20260408073635_AddIsPublicProperty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:36:36.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T06:35:50.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20260406154637_AddEventLink.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260406154637_AddEventLink.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Migrations\\20260406154637_AddEventLink.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260406154637_AddEventLink.cs",
+              "RelativeToolTip": "KMC.EventService\\Migrations\\20260406154637_AddEventLink.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T15:46:37.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20260406145614_UpdateEventModel.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260406145614_UpdateEventModel.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Migrations\\20260406145614_UpdateEventModel.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260406145614_UpdateEventModel.cs",
+              "RelativeToolTip": "KMC.EventService\\Migrations\\20260406145614_UpdateEventModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:56:15.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T07:12:49.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "KMC.EventWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T05:24:57.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260330154100_InitialCreateToSQL.cs",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260330154100_InitialCreateToSQL.cs",
+              "RelativeDocumentMoniker": "KMC.EventService\\Migrations\\20260330154100_InitialCreateToSQL.cs",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventService\\Migrations\\20260330154100_InitialCreateToSQL.cs",
+              "RelativeToolTip": "KMC.EventService\\Migrations\\20260330154100_InitialCreateToSQL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T15:41:00.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "KMC.EventWeb\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Source\\KMC.EventService\\KMC.EventWeb\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "KMC.EventWeb\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAACEAAAAAAAAAAAAqwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-27T06:56:12.955Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

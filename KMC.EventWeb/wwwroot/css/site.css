@@ -1,0 +1,43 @@
+﻿/* KMC Custom Branding */
+:root {
+    --kmc-green: #2d5a27;
+    --kmc-gold: #c5a059;
+    --kmc-light: #f8f9fa;
+}
+
+body {
+    background-color: var(--kmc-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: var(--kmc-green) !important;
+    border-bottom: 4px solid var(--kmc-gold);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(45, 90, 39, 0.8), rgba(45, 90, 39, 0.8)), url('https://images.unsplash.com/photo-1590059302652-32698991a0c8?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 0;
+    margin-bottom: 30px;
+}
+
+.card {
+    transition: transform 0.2s;
+    border: none;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+.btn-success {
+    background-color: var(--kmc-green);
+    border-color: var(--kmc-green);
+}
+
+    .btn-success:hover {
+        background-color: #1e3d1a;
+    }

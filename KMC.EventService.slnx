@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="KMC.EventService/KMC.EventService.csproj" />
+  <Project Path="KMC.EventWeb/KMC.EventWeb.csproj" Id="b81e39e4-4975-4845-99b3-7b46311262c2" />
+  <Project Path="OrganizerPortal/OrganizerPortal.csproj" Id="e00ed312-8b00-4583-b760-2c9612d66755" />
+</Solution>

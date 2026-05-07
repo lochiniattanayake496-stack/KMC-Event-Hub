@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "KMC.EventService\\KMC.EventService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "KMC.EventWeb\\KMC.EventWeb.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OrganizerPortal\\OrganizerPortal.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

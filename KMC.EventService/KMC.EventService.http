@@ -1,0 +1,6 @@
+@KMC.EventService_HostAddress = http://localhost:5102
+
+GET {{KMC.EventService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
